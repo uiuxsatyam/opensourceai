@@ -136,10 +136,20 @@ tr:hover td{background:color-mix(in srgb,var(--blue) 6%,var(--bg))}
 .more-commands summary::after{content:"+";color:var(--blue);font-size:24px;font-weight:400;transition:transform .2s}
 .more-commands[open] summary::after{content:"−"}
 .more-commands .grid{padding-top:8px}
+
+.site-nav{padding-top:24px;padding-bottom:18px}
+.site-nav .site-actions{display:flex;align-items:center;gap:10px}
+@media(max-width:760px){.site-nav{flex-wrap:wrap;row-gap:10px}.site-nav .links,.site-nav .site-actions{width:100%;justify-content:flex-end}}
+@media(max-width:560px){.site-nav{padding-top:22px;padding-bottom:16px}}
+
+main.wrap>section>h1{max-width:none;margin:0 0 24px;text-align:left}
+.back-link{gap:8px;background:var(--tint);color:var(--fg);border-color:var(--line)}
+.back-link svg{width:17px;height:17px;flex:none}
+.back-link:hover{background:var(--blue);border-color:var(--blue);color:#fff}
 </style>
 </head>
 <body>
-<nav class="wrap"><a class="logo" href="./"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#2563eb"/><g class="orbit"><circle cx="17" cy="17" r="9" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="40 16" stroke-linecap="round" transform="rotate(-25 17 17)"/></g><path d="M11 12l4.3 3.8M23 12l-4.3 3.8M11 22l4.3-3.8M23 22l-4.3-3.8" fill="none" stroke="#fff" stroke-width="1.35" stroke-linecap="round"/><circle cx="10.5" cy="11.5" r="1.8" fill="#fff"/><circle cx="23.5" cy="11.5" r="1.8" fill="#fff"/><circle cx="10.5" cy="22.5" r="1.8" fill="#fff"/><circle cx="23.5" cy="22.5" r="1.8" fill="#fff"/><path d="M17 14.4v5.2m-2.6-2.6h5.2" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg><b>Open Source AI</b></a><div class="links"><a href="#shelves">Explore</a><a href="#start">Quick start</a><a href="#licenses">Licenses</a><a href="#faq">FAQ</a><a class="btn" href="#apps">Browse apps</a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><svg id="themeIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.7 8.7 0 0 1 8.6 3.8 8.8 8.8 0 1 0 20.2 15.4Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="themeLabel">Dark mode</span></button></div></nav>
+<nav class="wrap site-nav"><a class="logo" href="./"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#2563eb"/><g class="orbit"><circle cx="17" cy="17" r="9" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="40 16" stroke-linecap="round" transform="rotate(-25 17 17)"/></g><path d="M11 12l4.3 3.8M23 12l-4.3 3.8M11 22l4.3-3.8M23 22l-4.3-3.8" fill="none" stroke="#fff" stroke-width="1.35" stroke-linecap="round"/><circle cx="10.5" cy="11.5" r="1.8" fill="#fff"/><circle cx="23.5" cy="11.5" r="1.8" fill="#fff"/><circle cx="10.5" cy="22.5" r="1.8" fill="#fff"/><circle cx="23.5" cy="22.5" r="1.8" fill="#fff"/><path d="M17 14.4v5.2m-2.6-2.6h5.2" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg><b>Open Source AI</b></a><div class="links"><a href="#shelves">Explore</a><a href="#start">Quick start</a><a href="#licenses">Licenses</a><a href="#faq">FAQ</a><a class="btn" href="#apps">Browse apps</a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><svg id="themeIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.7 8.7 0 0 1 8.6 3.8 8.8 8.8 0 1 0 20.2 15.4Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="themeLabel">Dark mode</span></button></div></nav>
 <header class="hero">
 <h1>AI apps you can read, run and change</h1>
 <p>A short, hand-picked shelf of open-source AI tools for your laptop or your own server.</p>
