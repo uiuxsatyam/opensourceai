@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://uiuxsatyam.github.io/opensourceai/sitemap.xml
+Sitemap: https://opensourceai-eta.vercel.app/sitemap.xml
