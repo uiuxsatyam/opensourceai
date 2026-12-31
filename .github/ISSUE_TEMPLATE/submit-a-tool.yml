@@ -1,0 +1,57 @@
+name: Submit an Open-Source AI Tool
+description: Suggest an open-source AI tool or library to add to the Open Source AI directory.
+title: "[Tool]: "
+labels: ["tool-submission"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Tool Name
+      placeholder: e.g. Ollama
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub Repository URL
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Run models
+        - Chat
+        - Documents
+        - Coding
+        - Images
+        - Audio
+        - Workflows
+        - Fine-tuning
+        - Evaluation
+        - Vector search
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: Open-Source License
+      placeholder: e.g. MIT, Apache 2.0, GPL 3.0, AGPL 3.0
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: One-line description
+      description: Plain-language summary of what the tool does (15 words or fewer).
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes (optional)
+      description: Any commercial tool it replaces or hardware requirements.
+    validations:
+      required: false
